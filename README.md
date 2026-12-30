@@ -1,4 +1,4 @@
-# Hi, I'm NE (以太)
+# Hi, I'm Newo Ether
 
 I build **Agora**, an open-source AI chat app for Android and desktop. You choose which models to use and which conversations to sync.
 
